@@ -1,0 +1,173 @@
+/* Windows 98 Color Scheme for Rofi (default layout) */
+
+configuration {
+    font: "Inter Tight Regular, Tahoma, MS Sans Serif, Microsoft Sans Serif, Tahoma, sans-serif 15";
+}
+
+* {
+    win98-gray:        #d4d0c8;
+    win98-dark-gray:   #808080;
+    win98-white:       #FFFFFF;
+    win98-black:       #000000;
+    win98-navy:        #000080;
+    win98-teal:        #008080;
+    win98-light-gray:  #DFDFDF;
+
+    background-color:  transparent;
+    text-color:        @win98-black;
+}
+
+window {
+    background-color:  @win98-gray;
+    border:            2px;
+    border-color:      @win98-white;
+    padding:           0px;
+    children:          [ wrapper ];
+    width: 400px;
+}
+
+wrapper {
+    orientation:       horizontal;
+    children:          [ sidebar-stripe, mainbox ];
+    background-color:  @win98-gray;
+    padding:           2px;
+}
+
+sidebar-stripe {
+    expand:            false;
+    background-color:  @win98-navy;
+    background-image:  url("~/.config/rofi/themes/win98-sidebar.png", height);
+    width:             30px;
+}
+
+mainbox {
+    background-color:  @win98-gray;
+    children:          [ inputbar, listview ];
+    spacing:           0px;
+    padding:           0px;
+}
+
+inputbar {
+    background-color:  @win98-gray;
+    text-color:        @win98-black;
+    padding:           4px 6px;
+    border:            0px 0px 1px 0px;
+    border-color:      @win98-dark-gray;
+    children:          [ prompt, textbox-prompt-colon, entry ];
+}
+
+prompt {
+    text-color:        @win98-black;
+    background-color:  inherit;
+    vertical-align:    0.5;
+}
+
+textbox-prompt-colon {
+    expand:            false;
+    str:               ":";
+    text-color:        @win98-black;
+    background-color:  inherit;
+    vertical-align:    0.5;
+}
+
+entry {
+    background-color:  @win98-white;
+    text-color:        @win98-black;
+    padding:           2px 4px;
+    border:            2px;
+    border-color:      @win98-dark-gray;
+    vertical-align:    0.5;
+}
+
+listview {
+    background-color:  @win98-gray;
+    border:            0px;
+    scrollbar:         false;
+    padding:           2px 0px;
+    lines:             15;
+    fixed-height:      true;
+    spacing:           0px;
+}
+
+element {
+    background-color:  @win98-gray;
+    text-color:        @win98-black;
+    padding:           2px 12px;
+}
+
+element-icon {
+    size:              32px;
+    padding:           0px 8px 0px 0px;
+    background-color:  inherit;
+}
+
+element-text {
+    background-color:  inherit;
+    text-color:        inherit;
+    vertical-align:    0.5;
+}
+
+element alternate.normal {
+    background-color:  @win98-gray;
+    text-color:        @win98-black;
+}
+
+element selected.normal {
+    background-color:  @win98-navy;
+    text-color:        @win98-white;
+}
+
+element-text selected.normal {
+    text-color:        @win98-white;
+}
+
+element-icon selected.normal {
+    text-color:        @win98-white;
+}
+
+element selected.urgent {
+    background-color:  @win98-navy;
+    text-color:        @win98-white;
+}
+
+element selected.active {
+    background-color:  @win98-navy;
+    text-color:        @win98-white;
+}
+
+element-text selected.urgent,
+element-text selected.active {
+    text-color:        @win98-white;
+}
+
+element normal.urgent {
+    text-color:        #FF0000;
+}
+
+element normal.active {
+    text-color:        @win98-teal;
+}
+
+element alternate.urgent {
+    background-color:  @win98-gray;
+    text-color:        #FF0000;
+}
+
+element alternate.active {
+    background-color:  @win98-gray;
+    text-color:        @win98-teal;
+}
+
+message {
+    background-color:  @win98-gray;
+    padding:           4px;
+}
+
+textbox {
+    background-color:  @win98-gray;
+    text-color:        @win98-black;
+}
+
+scrollbar {
+    background-color:  @win98-gray;
+}
