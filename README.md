@@ -11,4 +11,9 @@ Recommended font [Inter Tight](https://fonts.google.com/specimen/Inter+Tight) or
 * Unzip to `~/.config/rofi/`
 * Add `@theme "rofi98"` to the end of `~/.config/rofi/config.rasi`
 
+## Windows 95, 2000, Me, XP Scrollbars
+
+<img width="253" height="261" alt="image" src="https://github.com/user-attachments/assets/91c385fd-cd5e-4556-82aa-ea1931be64bd" />
+
+[Donwload here](https://www.deviantart.com/rob-the-roboman/art/Original-Windows-Captions-Skin-for-Classic-Shell-661305568)
 
