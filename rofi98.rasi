@@ -1,7 +1,7 @@
 /* Windows 98 Color Scheme for Rofi (default layout) */
 
 configuration {
-    font: "Inter Tight Regular 15";
+    font: "Inter Tight Regular, Tahoma, MS Sans Serif, Microsoft Sans Serif, Tahoma, sans-serif 15";
 }
 
 * {
