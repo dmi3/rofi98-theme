@@ -1,7 +1,7 @@
 /* Windows 98 Color Scheme for Rofi (default layout) */
 
 configuration {
-    font: "Inter Tight Regular, Tahoma, MS Sans Serif, Microsoft Sans Serif, Tahoma, sans-serif 15";
+    font: "Inter Tight Regular 15";
 }
 
 * {
@@ -42,7 +42,7 @@ sidebar-stripe {
 
 mainbox {
     background-color:  @win98-gray;
-    children:          [ inputbar, listview ];
+    children:          [ inputbar, message, listview ];
     spacing:           0px;
     padding:           0px;
 }
@@ -160,14 +160,24 @@ element alternate.active {
 
 message {
     background-color:  @win98-gray;
-    padding:           4px;
+    padding:           4px 6px;
+    border:            0px 0px 1px 0px;
+    border-color:      @win98-dark-gray;
 }
 
 textbox {
-    background-color:  @win98-gray;
+    background-color:  @win98-light-gray;
     text-color:        @win98-black;
+    padding:           2px 4px;
+    border:            2px;
+    border-color:      @win98-dark-gray;
+    vertical-align:    0.5;
+    horizontal-align:  0.0;
 }
 
 scrollbar {
     background-color:  @win98-gray;
 }
+
+
+
